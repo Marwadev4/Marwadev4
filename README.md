@@ -1,41 +1,27 @@
-<img width="1500" height="500" alt="Group 1" src="https://github.com/user-attachments/assets/c0ddbc5f-c5c9-49a9-92c0-53c0325f295a" />
-<h1 align="center">Hi 👋, I'm Marwa Mohammed</h1>
-<h3 align="center">A passionate Flutter Apps Developer from Iraq</h3>
-
-
-<img align="right" alt="coding" width="400" height="250"  src="https://cdn.dribbble.com/users/17707/screenshots/2413754/rrr.gif">
-
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=marwadev4&label=Profile%20views&color=0e75b6&style=flat" alt="marwadev4" /> </p>
-
-- 💬 Ask me about **Programming, Dart, Flutter,**
-
-- 📫 How to reach me **marwa.mohammed.jassim@gmail.com**
-
-- ⚡ Fun fact **I am funny😂**
-
-<h3 align="left">Connect with me:marwa.mohammed.jassim@gmail.com</h3>
-<p align="left">
-<a href="https://codepen.io/marwadev4" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/codepen.svg" alt="marwadev4" height="30" width="40" /></a>
-<a href="https://dev.to/marwadev" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/devto.svg" alt="marwadev" height="30" width="40" /></a>
-<a href="https://twitter.com/marwadev" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="marwadev" height="30" width="40" /></a>
-<a href="https://linkedin.com/in/marwa-mohammed-jassim97" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="marwa-mohammed-jassim97" height="30" width="40" /></a>
-<a href="https://stackoverflow.com/users/marwadev4" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/stack-overflow.svg" alt="marwadev4" height="30" width="40" /></a>
-<a href="https://medium.com/marwa.mohammed.jassim" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/medium.svg" alt="marwa.mohammed.jassim" height="30" width="40" /></a>
-<a href="https://www.leetcode.com/marwadev4" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="marwadev4" height="30" width="40" /></a>
-<a href="https://discord.gg/marwadnz" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/discord.svg" alt="marwadnz" height="30" width="40" /></a>
-</p>
-
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://dart.dev" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/dartlang/dartlang-icon.svg" alt="dart" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a> <a href="https://flutter.dev" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/flutterio/flutterio-icon.svg" alt="flutter" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://postman.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> <a href="https://www.sqlite.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="sqlite" width="40" height="40"/> </a> <a href="https://www.adobe.com/products/xd.html" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/adobe-xd.svg" alt="xd" width="40" height="40"/> </a> </p>
-
-
-
-<br><br>
-<p>
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=marwadev4&show_icons=true&locale=en&layout=compact" alt="marwadev4" /></p>
-
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=marwadev4&show_icons=true&locale=en" alt="marwadev4" /></p></p>
-
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=marwadev4&" alt="marwadev4" /></p>
-
-
+# Hi, I'm Marwa Mohammed 👋
+ 
+**Flutter Developer | Android & iOS | Open to remote work**
+Mosul, Iraq
+ 
+I build mobile apps with Flutter and Dart, with a focus on clean, maintainable code.
+I developed version 2 of **Mazadaty**, an online bidding app on
+[Google Play](https://play.google.com/store/apps/details?id=com.ccb.mazadaty) and the
+[App Store](https://apps.apple.com/sa/app/mazadaty/id6450014027).
+ 
+### Tech stack
+- **Mobile:** Flutter, Dart
+- **State management:** Bloc/Cubit, Stacked, GetX
+- **Backend:** REST APIs, Firebase, Supabase
+- **Architecture:** Clean Architecture, MVVM, SOLID
+- **Tools:** Git, Postman, Fastlane, Figma
+ 
+### Featured projects
+- [Fadfedty](https://github.com/Marwadev4/notes): notes and category management app
+- [Smart Ahwa Manager](https://github.com/Marwadev4/Smart-Ahwa-Manager-App): coffee house management app
+- [Movie App](https://github.com/Marwadev4/InternIntelligence_movie_app): movie browsing with the TMDB API
+- [Quote Generator](https://github.com/Marwadev4/quote-generator-mobile-app): quotes with GetX and SQLite
+- [Bookly](https://github.com/Marwadev4/bookly): book search with the Google Books API
+ 
+### Contact
+[Portfolio](https://marwadev4.vercel.app) · [LinkedIn](https://www.linkedin.com/in/marwa-mohammed-jassim97/) · marwa.mohamed.jasim@hotmail.com
+ 
